@@ -1,0 +1,13 @@
+pandas
+duckdb
+groq
+streamlit
+sqlparse
+matplotlib
+jupyter
+ipykernel
+python-dotenv
+tabulate
+openpyxl
+numpy
+python-dateutil
