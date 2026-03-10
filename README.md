@@ -141,13 +141,13 @@ This approach is increasingly used in modern **AI-powered analytics platforms**.
 Clone the repository:
 
 ```
-git clone https://github.com/yourusername/fmcg-ai-analytics-assistant.git
+git clone https://github.com/sidhanth01/Agentic-SQL-Assistant.git
 ```
 
 Navigate into the project:
 
 ```
-cd fmcg-ai-analytics-assistant
+cd Agentic-SQL-Assistant
 ```
 
 Install dependencies:
